@@ -2,6 +2,10 @@
 
 A React payment gateway assignment with a complete **simulated** payment lifecycle. No payment SDK, backend, real card processing, or money movement is involved. Use test details only.
 
+- [Live application](https://folio-pay-tanishq.netlify.app/)
+- [Public GitHub repository](https://github.com/tanishqtiwari25/payment-gateway-react)
+- [CI checks](https://github.com/tanishqtiwari25/payment-gateway-react/actions)
+
 ## Run locally
 
 Requires Node.js 22.12+ (or Node 24) and npm.
@@ -82,7 +86,9 @@ Zustand keeps lifecycle, current transaction, history, selected history item and
 
 The application is ready for static hosting. `vercel.json` and `netlify.toml` supply build settings. On Vercel or Netlify, import the public repository, run `npm run build`, and publish `dist`. No API keys or environment variables are required.
 
-Public GitHub publication and a hosted deployment require the user's connected accounts; no repository or live deployment has been created by this local build. After publishing, add both URLs here before submitting the assignment. Do not commit `node_modules`, browser profiles, or test card credentials from real users.
+The public repository contains section-based commits and automated CI for formatting, unit tests, production build and browser scenarios. Netlify is configured to build the `main` branch using `npm run build` and publish `dist`.
+
+Do not commit `node_modules`, browser profiles, or test card credentials from real users.
 
 ## References
 
